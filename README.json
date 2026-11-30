@@ -40,7 +40,7 @@
             "open_issues": 81,
             "owner": "mifi",
             "repo": "editly",
-            "stars": 5660,
+            "stars": 5661,
             "topics": [
               "animations",
               "cli",
@@ -390,7 +390,7 @@
             "open_issues": 2909,
             "owner": "bilibili",
             "repo": "ijkplayer",
-            "stars": 33232,
+            "stars": 33231,
             "topics": [
               "android",
               "ffmpeg",
@@ -445,7 +445,7 @@
             "open_issues": 42,
             "owner": "leandromoreira",
             "repo": "ffmpeg-libav-tutorial",
-            "stars": 11082,
+            "stars": 11083,
             "topics": [
               "codec",
               "ffmpeg",
@@ -516,7 +516,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:12:49.035Z",
+    "last_updated": "2026-11-30T01:54:12.069Z",
     "original_repository_info": {
       "archived": false,
       "description": "👻 A curated list of awesome FFmpeg resources.",
@@ -528,7 +528,7 @@
       "open_issues": 35,
       "owner": "transitive-bullshit",
       "repo": "awesome-ffmpeg",
-      "stars": 1202,
+      "stars": 1203,
       "topics": [
         "awesome",
         "awesome-list",
