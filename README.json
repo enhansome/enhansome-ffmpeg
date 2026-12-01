@@ -5,6 +5,48 @@
       "items": [
         {
           "node_type": "item",
+          "title": "HyperFrames",
+          "description": "Open-source AI video editor and framework that renders HTML, CSS and JavaScript animations to MP4 by seeking each frame in headless Chrome and encoding with FFmpeg.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+            "homepage": "https://hyperframes.studio",
+            "id": 1177402105,
+            "language": "TypeScript",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-01T09:12:19Z",
+            "open_issues": 326,
+            "owner": "heygen-com",
+            "repo": "hyperframes",
+            "stars": 93648,
+            "topics": [
+              "agent-skills",
+              "ai",
+              "ai-agents",
+              "ai-video",
+              "ai-video-editor",
+              "animation",
+              "claude-code",
+              "ffmpeg",
+              "gsap",
+              "html",
+              "html-to-video",
+              "mcp",
+              "motion-graphics",
+              "puppeteer",
+              "remotion-alternative",
+              "rendering",
+              "typescript",
+              "video-editing",
+              "video-editor",
+              "video-generation"
+            ]
+          },
+          "first_seen": "2026-12-01T09:21:01.579Z"
+        },
+        {
+          "node_type": "item",
           "title": "fluent-ffmpeg",
           "description": "A fluent API to FFmpeg. If you only use one tool from this list, it should be this one.",
           "children": [],
@@ -40,7 +82,7 @@
             "open_issues": 81,
             "owner": "mifi",
             "repo": "editly",
-            "stars": 5661,
+            "stars": 5663,
             "topics": [
               "animations",
               "cli",
@@ -100,7 +142,7 @@
             "open_issues": 34,
             "owner": "eugeneware",
             "repo": "ffmpeg-static",
-            "stars": 1412,
+            "stars": 1413,
             "topics": []
           },
           "first_seen": "2026-08-28T04:21:01.180Z"
@@ -390,7 +432,7 @@
             "open_issues": 2909,
             "owner": "bilibili",
             "repo": "ijkplayer",
-            "stars": 33231,
+            "stars": 33232,
             "topics": [
               "android",
               "ffmpeg",
@@ -445,7 +487,7 @@
             "open_issues": 42,
             "owner": "leandromoreira",
             "repo": "ffmpeg-libav-tutorial",
-            "stars": 11083,
+            "stars": 11085,
             "topics": [
               "codec",
               "ffmpeg",
@@ -474,7 +516,7 @@
             "open_issues": 1,
             "owner": "rendi-api",
             "repo": "ffmpeg-cheatsheet",
-            "stars": 1757,
+            "stars": 1758,
             "topics": [
               "automation",
               "cheatsheet",
@@ -516,7 +558,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:54:12.069Z",
+    "last_updated": "2026-12-01T09:21:01.579Z",
     "original_repository_info": {
       "archived": false,
       "description": "👻 A curated list of awesome FFmpeg resources.",
@@ -524,7 +566,7 @@
       "id": 127764675,
       "language": null,
       "license": null,
-      "last_commit": "2026-09-18T02:53:31Z",
+      "last_commit": "2026-12-01T06:16:11Z",
       "open_issues": 35,
       "owner": "transitive-bullshit",
       "repo": "awesome-ffmpeg",
@@ -536,7 +578,7 @@
         "fluent-ffmpeg"
       ]
     },
-    "original_repository_sha": "33040eb357067054268e9af5a39b72ab1017e0a1",
+    "original_repository_sha": "44d65523b752787446737f4fee182c6be06ab15b",
     "enhanced_repository": "enhansome/enhansome-ffmpeg",
     "enhanced_repository_description": null,
     "title": "Awesome FFmpeg with stars"
