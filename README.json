@@ -15,11 +15,11 @@
             "id": 1177402105,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T09:12:19Z",
-            "open_issues": 326,
+            "last_commit": "2026-12-02T15:52:41Z",
+            "open_issues": 327,
             "owner": "heygen-com",
             "repo": "hyperframes",
-            "stars": 93648,
+            "stars": 94580,
             "topics": [
               "agent-skills",
               "ai",
@@ -82,7 +82,7 @@
             "open_issues": 81,
             "owner": "mifi",
             "repo": "editly",
-            "stars": 5663,
+            "stars": 5666,
             "topics": [
               "animations",
               "cli",
@@ -142,7 +142,7 @@
             "open_issues": 34,
             "owner": "eugeneware",
             "repo": "ffmpeg-static",
-            "stars": 1413,
+            "stars": 1414,
             "topics": []
           },
           "first_seen": "2026-08-28T04:21:01.180Z"
@@ -163,7 +163,7 @@
             "open_issues": 52,
             "owner": "transitive-bullshit",
             "repo": "ffmpeg-concat",
-            "stars": 994,
+            "stars": 995,
             "topics": [
               "ffmpeg",
               "fluent-ffmpeg",
@@ -432,7 +432,7 @@
             "open_issues": 2909,
             "owner": "bilibili",
             "repo": "ijkplayer",
-            "stars": 33232,
+            "stars": 33233,
             "topics": [
               "android",
               "ffmpeg",
@@ -487,7 +487,7 @@
             "open_issues": 42,
             "owner": "leandromoreira",
             "repo": "ffmpeg-libav-tutorial",
-            "stars": 11085,
+            "stars": 11084,
             "topics": [
               "codec",
               "ffmpeg",
@@ -558,7 +558,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:21:01.579Z",
+    "last_updated": "2026-12-02T16:02:40.529Z",
     "original_repository_info": {
       "archived": false,
       "description": "👻 A curated list of awesome FFmpeg resources.",
@@ -567,7 +567,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-12-01T06:16:11Z",
-      "open_issues": 35,
+      "open_issues": 36,
       "owner": "transitive-bullshit",
       "repo": "awesome-ffmpeg",
       "stars": 1203,
