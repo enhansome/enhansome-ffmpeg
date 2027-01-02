@@ -10,16 +10,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+            "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
             "homepage": "https://hyperframes.studio",
             "id": 1177402105,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T15:52:41Z",
-            "open_issues": 327,
+            "last_commit": "2027-01-02T01:10:17Z",
+            "open_issues": 235,
             "owner": "heygen-com",
             "repo": "hyperframes",
-            "stars": 94580,
+            "stars": 118246,
             "topics": [
               "agent-skills",
               "ai",
@@ -61,7 +61,7 @@
             "open_issues": 418,
             "owner": "fluent-ffmpeg",
             "repo": "node-fluent-ffmpeg",
-            "stars": 8226,
+            "stars": 8223,
             "topics": []
           },
           "first_seen": "2026-08-28T04:21:01.180Z"
@@ -79,10 +79,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2025-05-12T07:03:44Z",
-            "open_issues": 81,
+            "open_issues": 82,
             "owner": "mifi",
             "repo": "editly",
-            "stars": 5666,
+            "stars": 5695,
             "topics": [
               "animations",
               "cli",
@@ -117,7 +117,7 @@
             "open_issues": 82,
             "owner": "Kagami",
             "repo": "ffmpeg.js",
-            "stars": 3462,
+            "stars": 3458,
             "topics": [
               "emscripten",
               "ffmpeg",
@@ -139,10 +139,10 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2026-03-21T10:28:10Z",
-            "open_issues": 34,
+            "open_issues": 35,
             "owner": "eugeneware",
             "repo": "ffmpeg-static",
-            "stars": 1414,
+            "stars": 1420,
             "topics": []
           },
           "first_seen": "2026-08-28T04:21:01.180Z"
@@ -163,7 +163,7 @@
             "open_issues": 52,
             "owner": "transitive-bullshit",
             "repo": "ffmpeg-concat",
-            "stars": 995,
+            "stars": 998,
             "topics": [
               "ffmpeg",
               "fluent-ffmpeg",
@@ -392,7 +392,7 @@
             "open_issues": 0,
             "owner": "steven-panxd",
             "repo": "lottie-render",
-            "stars": 3,
+            "stars": 4,
             "topics": [
               "animation",
               "bodymovin",
@@ -429,10 +429,10 @@
             "language": "C",
             "license": "GPL-2.0",
             "last_commit": "2024-08-13T00:53:33Z",
-            "open_issues": 2909,
+            "open_issues": 2920,
             "owner": "bilibili",
             "repo": "ijkplayer",
-            "stars": 33233,
+            "stars": 33240,
             "topics": [
               "android",
               "ffmpeg",
@@ -483,11 +483,11 @@
             "id": 109762904,
             "language": "C",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-06-18T14:18:13Z",
+            "last_commit": "2026-12-31T23:25:12Z",
             "open_issues": 42,
             "owner": "leandromoreira",
             "repo": "ffmpeg-libav-tutorial",
-            "stars": 11084,
+            "stars": 11078,
             "topics": [
               "codec",
               "ffmpeg",
@@ -516,7 +516,7 @@
             "open_issues": 1,
             "owner": "rendi-api",
             "repo": "ffmpeg-cheatsheet",
-            "stars": 1758,
+            "stars": 1761,
             "topics": [
               "automation",
               "cheatsheet",
@@ -544,7 +544,7 @@
             "open_issues": 1,
             "owner": "talwrii",
             "repo": "ffmpeg-cookbook",
-            "stars": 105,
+            "stars": 108,
             "topics": [
               "command-line",
               "cookbook",
@@ -558,7 +558,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T16:02:40.529Z",
+    "last_updated": "2027-01-02T01:11:30.096Z",
     "original_repository_info": {
       "archived": false,
       "description": "👻 A curated list of awesome FFmpeg resources.",
@@ -567,10 +567,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-12-01T06:16:11Z",
-      "open_issues": 36,
+      "open_issues": 58,
       "owner": "transitive-bullshit",
       "repo": "awesome-ffmpeg",
-      "stars": 1203,
+      "stars": 1212,
       "topics": [
         "awesome",
         "awesome-list",
